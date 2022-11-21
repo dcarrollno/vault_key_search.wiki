@@ -8,7 +8,7 @@ Vault Key Search is a simple Python program you can keep in your home dir and ex
 * Export your VAULT_ADDR and VAULT_TOKEN variables which you likely already have if you work with Vault. 
 * Pip install the module requirements
 
-## When you first run the searcher the backgrounded indexer will call out to Vault and begin building a local cached index of your Vault keys, saving it to a Python Shelve db file. That file is then searchable from your program for lightning fast results and you can search as many times as you want, hitting the local cache. Each time you start the program a new index will be built and updated. 
+When you first run the searcher the backgrounded indexer will call out to Vault and begin building a local cached index of your Vault keys, saving it to a Python Shelve db file. That file is then searchable from your program for lightning fast results and you can search as many times as you want, hitting the local cache. Each time you start the program a new index will be built and updated. 
 
 ## Future Enhancements
 It would be great to expand this to include other backends to search. For example we store many of our helm values in Vault under /helm, separate from our /secrets store. 
